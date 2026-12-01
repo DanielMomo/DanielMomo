@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="306" viewBox="0 0 640 306" role="img" aria-labelledby="t">
+  <title id="t">Terminal: whoami prints Daniel Goddard, founder at Daga Studio. Projects: SecondEye, Sobra na Venda, Pocket Grudge, Streamanage, Tibia Service, Breno Miranda and DuoHype (being built). Stack: TypeScript, React, Next.js, React Native, Node, AWS.</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 14px; fill: #1f2328; white-space: pre; }
+    .cover { transform: translateX(var(--w)); }
+    @keyframes type { from { transform: translateX(0); } to { transform: translateX(var(--w)); } }
+    @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="0.5" y="0.5" width="639" height="305" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <path d="M0.5 30 V10.5 a10 10 0 0 1 10 -10 H629.5 a10 10 0 0 1 10 10 V30 Z" fill="#f6f8fa"/>
+  <line x1="0.5" y1="30" x2="639.5" y2="30" stroke="#d0d7de"/>
+  <circle cx="20" cy="15" r="5.5" fill="#ff5f57"/><circle cx="38" cy="15" r="5.5" fill="#febc2e"/><circle cx="56" cy="15" r="5.5" fill="#28c840"/>
+  <text x="320" y="19.5" text-anchor="middle" style="font-size:12px;fill:#59636e">daniel@daga-studio: ~</text>
+
+  <g class="cmd">
+    <text x="20" y="52"><tspan fill="#1a7f37">$</tspan><tspan x="37.4">whoami</tspan></text>
+    <rect class="cover" x="35.4" y="37" width="58.199999999999996" height="22" fill="#ffffff"
+      style="--w:58.199999999999996px;animation:type 0.36s steps(6) 0.60s both"/>
+  </g>
+  <text class="out" x="20" y="74" style="animation:appear .01s linear 1.21s both"><tspan fill="#1f2328">Daniel Goddard</tspan><tspan fill="#59636e"> · founder @ </tspan><tspan fill="#bc4c00">Daga Studio</tspan></text>
+  <g class="cmd">
+    <text x="20" y="104"><tspan fill="#1a7f37">$</tspan><tspan x="37.4">ls ~/projects</tspan></text>
+    <rect class="cover" x="35.4" y="89" width="119.1" height="22" fill="#ffffff"
+      style="--w:119.1px;animation:type 0.78s steps(13) 1.66s both"/>
+  </g>
+  <text class="out" x="20" y="126" style="animation:appear .01s linear 2.69s both"><tspan fill="#bc4c00">secondeye/</tspan><tspan fill="#1f2328">  </tspan><tspan fill="#bc4c00">sobra-na-venda/</tspan><tspan fill="#1f2328">  </tspan><tspan fill="#bc4c00">pocket-grudge/</tspan><tspan fill="#1f2328">  </tspan><tspan fill="#bc4c00">streamanage/</tspan></text>
+  <text class="out" x="20" y="148" style="animation:appear .01s linear 2.81s both"><tspan fill="#bc4c00">tibia-service/</tspan><tspan fill="#1f2328">  </tspan><tspan fill="#bc4c00">breno-miranda/</tspan><tspan fill="#1f2328">  </tspan><tspan fill="#bc4c00">duohype/</tspan><tspan fill="#59636e">  (building)</tspan></text>
+  <g class="cmd">
+    <text x="20" y="178"><tspan fill="#1a7f37">$</tspan><tspan x="37.4">cat stack.txt</tspan></text>
+    <rect class="cover" x="35.4" y="163" width="119.1" height="22" fill="#ffffff"
+      style="--w:119.1px;animation:type 0.78s steps(13) 3.26s both"/>
+  </g>
+  <text class="out" x="20" y="200" style="animation:appear .01s linear 4.29s both"><tspan fill="#1f2328">TypeScript · React · Next.js · React Native · Node · AWS</tspan></text>
+  <g class="cmd">
+    <text x="20" y="230"><tspan fill="#1a7f37">$</tspan><tspan x="37.4">npm test &amp;&amp; npm run deploy</tspan></text>
+    <rect class="cover" x="35.4" y="215" width="232.2" height="22" fill="#ffffff"
+      style="--w:232.2px;animation:type 1.56s steps(26) 4.74s both"/>
+  </g>
+  <text class="out" x="20" y="252" style="animation:appear .01s linear 6.55s both"><tspan fill="#1a7f37">✓ </tspan><tspan fill="#1f2328">tests green, shipped to production</tspan></text>
+  <g style="animation:appear .01s linear 7.00s both">
+    <text x="20" y="282" fill="#1a7f37">$</text>
+    <rect class="cursor" x="37.4" y="269" width="8" height="16" fill="#bc4c00"/>
+  </g>
+</svg>
