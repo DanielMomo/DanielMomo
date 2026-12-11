@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="718" height="168" viewBox="0 0 718 168" role="img" aria-labelledby="g">
-  <title id="g">2011 contributions in the last year</title>
+  <title id="g">2028 contributions in the last year</title>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; fill: #8b949e; }
     @keyframes pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
@@ -9,7 +9,7 @@
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <rect x="0.5" y="0.5" width="717" height="167" rx="10" fill="#0d1117" stroke="#30363d"/>
-  <text x="16" y="26"><tspan fill="#f0883e">▸</tspan> <tspan fill="#e6edf3">2,011</tspan> contributions in the last year</text>
+  <text x="16" y="26"><tspan fill="#f0883e">▸</tspan> <tspan fill="#e6edf3">2,028</tspan> contributions in the last year</text>
   <rect x="16" y="44" width="10" height="10" rx="2" fill="#161b22"/>
   <rect x="16" y="57" width="10" height="10" rx="2" fill="#161b22"/>
   <rect x="16" y="70" width="10" height="10" rx="2" fill="#161b22"/>
@@ -379,6 +379,7 @@
   <rect x="692" y="70" width="10" height="10" rx="2" fill="#5a2a12" style="animation:pop .5s ease-out 1.820s both"/>
   <rect x="692" y="83" width="10" height="10" rx="2" fill="#ffa657" style="animation:pop .5s ease-out 1.820s both"/>
   <rect x="692" y="96" width="10" height="10" rx="2" fill="#5a2a12" style="animation:pop .5s ease-out 1.820s both"/>
+  <rect x="692" y="109" width="10" height="10" rx="2" fill="#5a2a12" style="animation:pop .5s ease-out 1.820s both"/>
   <rect class="scan" x="14" y="40" width="3" height="96" rx="1.5" fill="#f0883e"/>
   <text x="600" y="154" text-anchor="end">less</text><rect x="606" y="145" width="10" height="10" rx="2" fill="#161b22"/><rect x="619" y="145" width="10" height="10" rx="2" fill="#5a2a12"/><rect x="632" y="145" width="10" height="10" rx="2" fill="#9a4a1c"/><rect x="645" y="145" width="10" height="10" rx="2" fill="#d8682a"/><rect x="658" y="145" width="10" height="10" rx="2" fill="#ffa657"/><text x="674" y="154">more</text>
 </svg>
