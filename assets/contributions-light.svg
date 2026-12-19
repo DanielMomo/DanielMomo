@@ -380,6 +380,7 @@
   <rect x="692" y="83" width="10" height="10" rx="2" fill="#ffd8b5" style="animation:pop .5s ease-out 1.820s both"/>
   <rect x="692" y="96" width="10" height="10" rx="2" fill="#ffd8b5" style="animation:pop .5s ease-out 1.820s both"/>
   <rect x="692" y="109" width="10" height="10" rx="2" fill="#eff2f5"/>
+  <rect x="692" y="122" width="10" height="10" rx="2" fill="#eff2f5"/>
   <rect class="scan" x="14" y="40" width="3" height="96" rx="1.5" fill="#bc4c00"/>
   <text x="600" y="154" text-anchor="end">less</text><rect x="606" y="145" width="10" height="10" rx="2" fill="#eff2f5"/><rect x="619" y="145" width="10" height="10" rx="2" fill="#ffd8b5"/><rect x="632" y="145" width="10" height="10" rx="2" fill="#fb8f44"/><rect x="645" y="145" width="10" height="10" rx="2" fill="#e16f24"/><rect x="658" y="145" width="10" height="10" rx="2" fill="#953800"/><text x="674" y="154">more</text>
 </svg>
